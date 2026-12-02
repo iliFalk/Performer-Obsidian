@@ -57,5 +57,5 @@ A template is three prompts: one names the note, one fills each property, one sh
 
 ## Docs
 
-- `docs/DEVELOPMENT.md` — templates in full, the capabilities, the stack, and how to build the plugin.
+- `docs/development.md` — templates in full, the capabilities, the stack, and how to build the plugin.
 - `LICENSE` — MIT.
